@@ -6,7 +6,7 @@ work:
   location: "Los Angeles, CA"
   arrangement: "Remote"
 start_month: "2026-06"
-end_month: null
+end_month: "2026-09"
 technologies:
   - "Rust"
   - "TypeScript"
