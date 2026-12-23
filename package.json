@@ -10,8 +10,8 @@
     "lint": "pnpm exec eslint \"src/**/*.{js,ts,astro}\"",
     "format": "pnpm exec prettier \"src/**/*.{js,ts,astro}\" --write",
     "build-gh-pages": "pnpm run build && touch ./docs/.nojekyll && git add ./docs",
-    "changesets": "npx changeset",
-    "bump": "npx changeset version && git add CHANGELOG.md"
+    "changesets": "pnpm exec changeset",
+    "bump": "pnpm exec changeset version && git add CHANGELOG.md"
   },
   "repository": {
     "type": "git",
