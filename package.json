@@ -9,7 +9,7 @@
     "preview": "pnpm exec astro preview",
     "lint": "pnpm exec eslint \"src/**/*.{js,ts,astro}\"",
     "format": "pnpm exec prettier \"src/**/*\" --write",
-    "build-gh-pages": "next build && touch ./docs/.nojekyll && git add ./docs",
+    "build-gh-pages": "pnpm run build && touch ./docs/.nojekyll && git add ./docs",
     "changesets": "npx changeset",
     "bump": "npx changeset version && git add CHANGELOG.md"
   },
@@ -25,23 +25,23 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@lucide/astro": "1.53.0",
-    "@tailwindcss/vite": "4.3.3",
-    "astro": "7.3.8"
+    "@lucide/astro": "1.95.0",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.3"
   },
   "devDependencies": {
-    "@astrojs/ts-plugin": "1.10.12",
-    "@changesets/cli": "3.0.3",
+    "@astrojs/ts-plugin": "1.11.1",
+    "@changesets/cli": "3.2.0",
     "@tailwindcss/typography": "0.5.20",
-    "@typescript/native": "npm:typescript@7.0.2",
-    "eslint": "10.12.0",
-    "eslint-plugin-astro": "3.2.1",
-    "prettier": "3.9.9",
-    "prettier-plugin-astro": "1.1.0",
+    "@typescript/native": "npm:typescript@7.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.71.1",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
   }
 }
