@@ -8,7 +8,7 @@
     "build": "pnpm exec astro build",
     "preview": "pnpm exec astro preview",
     "lint": "pnpm exec eslint \"src/**/*.{js,ts,astro}\"",
-    "format": "pnpm exec prettier \"src/**/*\" --write",
+    "format": "pnpm exec prettier \"src/**/*.{js,ts,astro}\" --write",
     "build-gh-pages": "pnpm run build && touch ./docs/.nojekyll && git add ./docs",
     "changesets": "npx changeset",
     "bump": "npx changeset version && git add CHANGELOG.md"
