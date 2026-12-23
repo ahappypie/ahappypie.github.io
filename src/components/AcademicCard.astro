@@ -1,0 +1,14 @@
+---
+interface Props {
+  degree: string;
+  color: string;
+}
+const { degree, color } = Astro.props;
+---
+
+<div class="academic-card" data-tone={color}>
+  <h3>{degree}</h3>
+  <div class="academic-details">
+    <slot />
+  </div>
+</div>

@@ -1,15 +1,17 @@
 {
   "name": "ahappypie.github.io",
-  "version": "2.4.2",
+  "version": "3.0.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "next dev",
-    "build": "next build",
-    "lint": "next lint",
-    "start": "next start",
-    "build-gh-pages": "next build && touch ./docs/.nojekyll && git add ./docs",
-    "changesets": "npx changeset",
-    "bump": "npx changeset version && git add CHANGELOG.md"
+    "test": "pnpm exec vitest run",
+    "test:watch": "pnpm exec vitest",
+    "dev": "pnpm exec astro dev",
+    "build": "pnpm exec astro build",
+    "preview": "pnpm exec astro preview",
+    "lint": "pnpm exec eslint \"src/**/*.{js,ts,astro}\"",
+    "format": "pnpm exec prettier \"src/**/*.{js,ts,astro}\" --write",
+    "build-gh-pages": "pnpm run build && touch ./docs/.nojekyll && git add ./docs",
+    "changesets": "pnpm exec changeset",
+    "bump": "pnpm exec changeset version && git add CHANGELOG.md"
   },
   "repository": {
     "type": "git",
@@ -21,26 +23,25 @@
     "url": "https://github.com/ahappypie/ahappypie.github.io/issues"
   },
   "private": true,
+  "type": "module",
   "dependencies": {
-    "contentlayer": "^0.3.0",
-    "next": "^13.3.4",
-    "next-contentlayer": "^0.3.4",
-    "next-themes": "^0.2.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-wrap-balancer": "^1.0.0"
+    "@lucide/astro": "1.95.0",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.3"
   },
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.9",
-    "autoprefixer": "^10.4.14",
-    "postcss": "^8.4.27",
-    "tailwindcss": "^3.3.3",
-    "clsx": "^2.0.0",
-    "typescript": "^5.1.6",
-    "@types/react": "18.2.18",
-    "eslint": "^8.46.0",
-    "eslint-config-next": "^13.4.12",
-    "prettier": "^3.0.1",
-    "@changesets/cli": "^2.26.2"
+    "@astrojs/ts-plugin": "1.11.1",
+    "@changesets/cli": "3.2.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@typescript/native": "npm:typescript@7.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
   }
 }
